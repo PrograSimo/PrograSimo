@@ -11,7 +11,7 @@
 
 I care about the details that make things click—whether it's explaining a tricky math equation, writing clean code, keeping the books accurate, or making sure every project serves a real purpose. Guided by my spiritual values of unity and service, I'm building my path in tech and constantly learning. That's probably why my repositories keep growing, from classroom tools to accounting automation scripts.
 
-Open to collaborations, junior/full-stack roles, and educational or accounting projects. You'll find me on [LinkedIn](https://www.linkedin.com/in/simonette-paoletti-703507302/en) and [GitHub](https://github.com/PrograSimo). The fastest way to reach me is [email](mailto:4lifesimomejorandovidas@gmail.com) or [WhatsApp](https://wa.me/584243088307).
+Open to collaborations, junior/full-stack roles, and educational or accounting projects. You'll find me on [LinkedIn](https://www.linkedin.com/in/simonette-paoletti-703507302/en) and [GitHub](https://github.com/PrograSimo). The fastest way to reach me is [email](mailto:4lifesimomejorandovidas@gmail.com).
 
 ---
 
