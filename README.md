@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Sube tu logo como logo.png o logo.svg en el repo para que aparezca aquí -->
-<img src="./logo2.jpg" alt="Simonette Paoletti Logo" width="80" height="80" />
+<img src="./logo.png" alt="Simonette Paoletti Logo" width="80" height="80" />
 
 ### Simonette Paoletti
 
