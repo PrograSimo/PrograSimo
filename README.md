@@ -26,7 +26,7 @@ I enjoy turning everyday teaching and accounting challenges into clear, useful t
 * Based in → Venezuela, working in Spanish and English
 * Core stack → Python, PHP, JavaScript, PostgreSQL, MySQL
 * Learning & exploring → TypeScript, Golang, modern React/Next.js ecosystems, and cloud infrastructure
-* Values → Bahá'í principles of service, clarity, and continuous learning
+* Values → Spiritual principles of service, clarity, and continuous learning
 * On GitHub → building `PrograSimo` one commit at a time
 
 ---
