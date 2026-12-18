@@ -44,6 +44,10 @@ I enjoy turning everyday teaching and accounting challenges into clear, useful t
 * [repo-3](https://github.com/PrograSimo/repo-3) → Interactive English & math practice apps.
 -->
 
+* [mi-juego-practico](https://github.com/PrograSimo/mi-juego-practico) → Real-time multiplayer Rock, Paper, Scissors mobile app built with React Native, Expo, TypeScript, and Socket.io.
+* [mi-juego-servidor](https://github.com/PrograSimo/mi-juego-servidor) → Real-time backend server for the multiplayer game built with NestJS, TypeScript, and WebSockets (Socket.io).
+* 
+
 ---
 
 <div align="center">
